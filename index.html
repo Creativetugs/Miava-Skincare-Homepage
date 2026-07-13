@@ -9,7 +9,9 @@
     <style>
         body { font-family: 'Inter', sans-serif; }
         h1, h2, h3 { font-family: 'Playfair Display', serif; }
-        .hero-bg { background-image: url('https://miavaskincare.com/wp-content/uploads/2017/01/slider2.jpg'); }
+        .bg-hero { background-image: url('https://miavaskincare.com/wp-content/uploads/2017/01/slider2.jpg'); background-size: cover; background-position: center; }
+        .bg-results { background-image: url('https://miavaskincare.com/wp-content/uploads/2017/01/slider3.jpg'); background-size: cover; background-position: center; }
+        .bg-cta { background-image: linear-gradient(rgba(6, 78, 59, 0.9), rgba(6, 78, 59, 0.9)), url('https://miavaskincare.com/wp-content/uploads/2016/11/village-form-bg.jpg'); background-size: cover; background-position: center; }
     </style>
 </head>
 <body class="bg-stone-50 text-stone-800">
@@ -22,7 +24,7 @@
     </nav>
 
     <main>
-        <section class="relative py-20 md:py-32 overflow-hidden bg-stone-100">
+        <section class="relative py-20 md:py-32 bg-stone-100">
             <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
                 <div>
                     <h1 class="text-4xl md:text-6xl text-stone-900 leading-tight mb-6">Luxury Facials & Advanced Skincare in Williamsville, NY</h1>
@@ -79,19 +81,30 @@
                 <h2 class="text-4xl text-center mb-4">Featured Treatments</h2>
                 <p class="text-center text-stone-600 mb-16 text-lg">Personalized Treatments for Every Skin Type</p>
                 <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    {[
-                        {title: "HydraFacial MD®", desc: "Deep cleansing, exfoliation, hydration and antioxidant infusion for instantly healthier-looking skin."},
-                        {title: "Luxury Facials", desc: "Relaxing customized facials designed for hydration, anti-aging and radiant skin."},
-                        {title: "IPL Photo Rejuvenation", desc: "Reduce pigmentation, sun damage and uneven skin tone while stimulating collagen."},
-                        {title: "LED Light Therapy", desc: "Improve acne, inflammation and signs of aging using clinically proven light therapy."},
-                        {title: "Laser Skin Tightening", desc: "Encourage natural collagen production for firmer, smoother skin without surgery."},
-                        {title: "Oxygen Infusion Treatments", desc: "Hydrate and rejuvenate tired skin using professional oxygen therapy."}
-                    ].map(t => `
-                        <div class="bg-white p-8 rounded-xl shadow-sm border border-stone-200">
-                            <h3 class="text-xl font-bold mb-3 text-emerald-800">${t.title}</h3>
-                            <p class="text-stone-600">${t.desc}</p>
-                        </div>
-                    `).join('')}
+                    <div class="bg-white p-8 rounded-xl shadow-sm border border-stone-200">
+                        <h3 class="text-xl font-bold mb-3 text-emerald-800">HydraFacial MD®</h3>
+                        <p class="text-stone-600">Deep cleansing, exfoliation, hydration and antioxidant infusion for instantly healthier-looking skin.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-sm border border-stone-200">
+                        <h3 class="text-xl font-bold mb-3 text-emerald-800">Luxury Facials</h3>
+                        <p class="text-stone-600">Relaxing customized facials designed for hydration, anti-aging and radiant skin.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-sm border border-stone-200">
+                        <h3 class="text-xl font-bold mb-3 text-emerald-800">IPL Photo Rejuvenation</h3>
+                        <p class="text-stone-600">Reduce pigmentation, sun damage and uneven skin tone while stimulating collagen.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-sm border border-stone-200">
+                        <h3 class="text-xl font-bold mb-3 text-emerald-800">LED Light Therapy</h3>
+                        <p class="text-stone-600">Improve acne, inflammation and signs of aging using clinically proven light therapy.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-sm border border-stone-200">
+                        <h3 class="text-xl font-bold mb-3 text-emerald-800">Laser Skin Tightening</h3>
+                        <p class="text-stone-600">Encourage natural collagen production for firmer, smoother skin without surgery.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-sm border border-stone-200">
+                        <h3 class="text-xl font-bold mb-3 text-emerald-800">Oxygen Infusion Treatments</h3>
+                        <p class="text-stone-600">Hydrate and rejuvenate tired skin using professional oxygen therapy.</p>
+                    </div>
                 </div>
                 <div class="text-center mt-12"><a href="#contact" class="bg-stone-800 text-white px-8 py-4 rounded-lg hover:bg-stone-900 transition">Explore All Treatments</a></div>
             </div>
@@ -102,12 +115,12 @@
                 <h2 class="text-4xl mb-8">Why Clients Keep Coming Back</h2>
                 <p class="text-lg text-stone-600 mb-12 italic">More Than Treatments—Relationships Built Over Decades. Many of our clients have trusted JoAnn for 15, 20, and even 30 years because they know they're receiving honest advice, personalized care, and exceptional results.</p>
                 <div class="grid sm:grid-cols-2 gap-4">
-                    <div class="flex items-center">✓ Personalized skincare plans</div>
-                    <div class="flex items-center">✓ Relaxing boutique experience</div>
-                    <div class="flex items-center">✓ Advanced professional equipment</div>
-                    <div class="flex items-center">✓ Premium skincare products</div>
-                    <div class="flex items-center">✓ Honest recommendations</div>
-                    <div class="flex items-center">✓ Attention to every detail</div>
+                    <div class="flex items-center gap-2">✓ Personalized skincare plans</div>
+                    <div class="flex items-center gap-2">✓ Relaxing boutique experience</div>
+                    <div class="flex items-center gap-2">✓ Advanced professional equipment</div>
+                    <div class="flex items-center gap-2">✓ Premium skincare products</div>
+                    <div class="flex items-center gap-2">✓ Honest recommendations</div>
+                    <div class="flex items-center gap-2">✓ Attention to every detail</div>
                 </div>
             </div>
         </section>
@@ -197,7 +210,7 @@
             </div>
         </section>
 
-        <section id="contact" class="py-24 bg-emerald-900 text-white text-center bg-cover bg-center" style="background-image: linear-gradient(rgba(6, 78, 59, 0.9), rgba(6, 78, 59, 0.9)), url('https://miavaskincare.com/wp-content/uploads/2016/11/village-form-bg.jpg');">
+        <section id="contact" class="py-24 bg-cta text-white text-center bg-cover bg-center">
             <div class="max-w-2xl mx-auto px-6">
                 <h2 class="text-4xl mb-6">Ready to Love Your Skin Again?</h2>
                 <p class="text-emerald-100 mb-8 text-lg">Experience personalized skincare from one of Williamsville's most trusted estheticians. Book your appointment today and discover why clients have been returning to Miava Skincare for over 30 years.</p>
